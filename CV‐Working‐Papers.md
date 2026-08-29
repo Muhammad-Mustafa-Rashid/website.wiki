@@ -1,7 +1,7 @@
 Working Papers. 
 ------------------
 
-Computation Microeconomics
+Computational Microeconomics
 
 [Micro1.pdf](https://github.com/user-attachments/files/31602835/Micro1.pdf)
 [Micro2.pdf](https://github.com/user-attachments/files/31602838/Micro2.pdf)
