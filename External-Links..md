@@ -1,5 +1,9 @@
 External Links:
 
+Orcid
+
+-----------
+
 [Linkedin](https://www.linkedin.com/in/mmrashid19/)
 
 ----------
@@ -10,7 +14,7 @@ External Links:
 
 [Google Scholar]()
 
-[text](url)
+[Google Scholar](url)
 
 [Google Knowledge Panel](url)
 
