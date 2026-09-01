@@ -1,14 +1,14 @@
 External Links:
 
-[Orcid](url)
+-----------
 
 -----------
 
-[Linkedin](https://www.linkedin.com/in/mmrashid19/)
+[Orcid](url)
 
 ----------
 
-[Ideas Repec, Economics and Finance Repository](url)
+----------
 
 ----------
 
@@ -18,3 +18,8 @@ External Links:
 
 [Google Knowledge Panel](url)
 
+----------------------------
+
+[Linkedin](https://www.linkedin.com/in/mmrashid19/)
+
+--------
