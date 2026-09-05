@@ -10,3 +10,5 @@ External Links:
 ----------
 [Linkedin](https://www.linkedin.com/in/mmrashid19/)
 --------
+
+[Star Wars Fandom ](https://starwars.fandom.com/wiki/User:Mmrashid19)
