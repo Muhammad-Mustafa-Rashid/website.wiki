@@ -1,0 +1,1 @@
+Dedicated Page to Enviromental Philosophy specifically John Muirs Enviromental Philosophy. 
