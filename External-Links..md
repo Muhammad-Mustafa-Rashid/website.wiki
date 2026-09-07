@@ -1,4 +1,4 @@
-External Links:
+External Links for Research Publications.
 
 [Open Alex](https://openalex.org/authors/A5108261727)
 -----------
@@ -13,6 +13,3 @@ External Links:
 [Linkedin](https://www.linkedin.com/in/mmrashid19/)
 ----------
 
-------------
-[Star Wars Fandom ](https://starwars.fandom.com/wiki/User:Mmrashid19)
-----------
