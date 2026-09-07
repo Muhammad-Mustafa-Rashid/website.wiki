@@ -3,19 +3,13 @@ External Links:
 -----------
 [Orcid](https://orcid.org/0000-0001-6651-9161)
 ----------
-[Google Scholar]()
+[Google Scholar](https://scholar.google.com/citations?user=UaDNk4sAAAAJ&hl=en)
 ----------
-[Google Scholar]()
+[Google Scholar](https://scholar.google.com/citations?user=VbKenhUAAAAJ&hl=en&authuser=1)
 ----------
-[Google Knowledge Panel](url)
+[Google Knowledge Panel](https://www.google.com/search?q=Muhammad+Mustafa+Rashid&kgmid=/g/11myc94w23)
 ----------
 [Linkedin](https://www.linkedin.com/in/mmrashid19/)
 ----------
 [Star Wars Fandom ](https://starwars.fandom.com/wiki/User:Mmrashid19)
 ----------
-<form action="https://www.base-search.net/Search/Results" method="get" accept-charset="UTF-8">
-<input type="text" name="lookfor" style="width:200px;" maxlength="1024" />
-<input type="submit" value="Search BASE" />
-<input type="hidden" name="l" value="en" />
-<input type="hidden" name="refid" value="dcexternen" />
-</form>
