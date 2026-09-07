@@ -1,5 +1,6 @@
 External Links:
 
+[Open Alex](https://openalex.org/authors/A5108261727)
 -----------
 [Orcid](https://orcid.org/0000-0001-6651-9161)
 ----------
@@ -11,5 +12,7 @@ External Links:
 ----------
 [Linkedin](https://www.linkedin.com/in/mmrashid19/)
 ----------
+
+------------
 [Star Wars Fandom ](https://starwars.fandom.com/wiki/User:Mmrashid19)
 ----------
