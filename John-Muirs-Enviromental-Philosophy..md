@@ -1,1 +1,0 @@
-John Muir's Environmental Philosophy.
