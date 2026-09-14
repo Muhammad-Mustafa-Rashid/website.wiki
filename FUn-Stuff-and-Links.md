@@ -4,7 +4,8 @@ Fun Stuff and Links
 
 --------------------
 
-[Pinterest] (https://www.pinterest.com/mmrashid19/)
+[Pinterest](https://www.pinterest.com/mmrashid19/)
+
 -------------------
 
 [Star-War-Wookepdia](https://starwars.fandom.com/wiki/User:Mmrashid19)
