@@ -3,11 +3,11 @@ Curriculum Vitae:
 Education: 
 
 
-
 ------------------------
+
 MBA, International Business, University of Detroit Mercy, 2019-2022
-------------------------
 
+------------------------
 
 MA in Economics, University of Detroit Mercy, 2018-2019
 ---------------------------------------------------------------------------------------------
@@ -49,6 +49,8 @@ Operations Management Certification 2026 (ASCM)
 FRM Certification: Introduction to Financial Risk Management 2026 (FRM)
 
 CFA Institute: Foundations of Investment Management 2026 
+
+Free Coding Boot Camp.
 
 ------------------------------
 
