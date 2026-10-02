@@ -2,12 +2,9 @@ Publications and Research Links.
 
 Research Links: 
 
-
-
+Open Alex
 
 Orcid
-
-Open Alex
 
 Linkedin
 
