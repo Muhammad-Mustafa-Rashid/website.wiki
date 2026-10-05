@@ -39,22 +39,30 @@ Academia.edu
 
 
 
-
-
-
 Books: 
 
 Research Papers. 
 
+
+https://ideas.repec.org/f/pra1387.html](https://ideas.repec.org/f/pra1387.html)
+
+https://econpapers.repec.org/RAS/pra1387.htm
+
+ https://philpeople.org/profiles/muhammad-mustafa-rashid-1
+
+https://papers.ssrn.com/Sol3/Cf_Dev/AbsByAuth.cfm?per_id=10759377
+
+https://openalex.org/authors/A5108261727
+
+https://www.webofscience.com/wos/author/record/W-5791-2018
+
+https://www.lens.org/lens/profile/mmrashid19/scholar?null
+
+https://www.lens.org/lens/profile/mmrashid19
+
+https://orcid.org/my-orcid?orcid=0000-0001-6651-9161
+
+https://www.ncbi.nlm.nih.gov/myncbi/muhammad%20mustafa.rashid.1/bibliography/public/
+
 https://scholar.google.com/citations?hl=en&user=UaDNk4sAAAAJ&view_op=list_works&gmla=AERr9JHzSfevj28ECd1MwTLQlU9tJhz9DPkJfXcUpykB-__xA_HeZrBIpGF1hiRX784Cp7k9vxXSwdbvOIt9f4hy
 https://www.google.com/search?q=Muhammad+Mustafa+Rashid&kgmid=/g/11myc94w23
- https://ideas.repec.org/f/pra1387.html](https://ideas.repec.org/f/pra1387.html)
-https://econpapers.repec.org/RAS/pra1387.htm
- https://philpeople.org/profiles/muhammad-mustafa-rashid-1
-https://papers.ssrn.com/Sol3/Cf_Dev/AbsByAuth.cfm?per_id=10759377
-https://openalex.org/authors/A5108261727
-https://www.webofscience.com/wos/author/record/W-5791-2018
-https://www.lens.org/lens/profile/mmrashid19/scholar?null
-https://www.lens.org/lens/profile/mmrashid19
-https://orcid.org/my-orcid?orcid=0000-0001-6651-9161
-https://www.ncbi.nlm.nih.gov/myncbi/muhammad%20mustafa.rashid.1/bibliography/public/
