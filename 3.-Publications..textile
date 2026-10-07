@@ -44,6 +44,8 @@ Pub Med.
 
 Open Alex
 
+"HAL":https://cv.hal.science/mmrashid19
+
 Books: 
 
 Research Papers. 
