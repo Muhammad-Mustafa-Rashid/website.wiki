@@ -50,7 +50,7 @@ Research Papers.
 
 [Ideas Repec](https://ideas.repec.org/f/pra1387.html](https://ideas.repec.org/f/pra1387.html)
 
-[Econ Papers], ([url](https://econpapers.repec.org/RAS/pra1387.htm))
+[Econ Paper](https://econpapers.repec.org/RAS/pra1387.htm)
 
 [PhilPeople](https://philpeople.org/profiles/muhammad-mustafa-rashid-1)
 
