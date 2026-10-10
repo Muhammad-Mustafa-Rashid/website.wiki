@@ -1,8 +1,8 @@
 Books: 
 
-"Essays in Economics: Macroeconomic analyzes and perspectives of economic thought, Vol 1. 
+"Essays in Economics: Macroeconomic analyzes and perspectives of economic thought, Vol 1.":https://econsciences.com/e-978-625-7501-81-1/
 
-"Rashid, 2026, Essays in Economics: Macroeconomic analyzes and perspectives of economic thought vol.2":https://econsciences.com/e-978-625-8190-87-8/
+"Rashid, 2026, Essays in Economics: Macroeconomic analyzes and perspectives of economic thought, Vol. 2":https://econsciences.com/e-978-625-8190-87-8/
 
 
 Journal Publications: 
