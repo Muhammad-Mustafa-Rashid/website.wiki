@@ -2,7 +2,8 @@
 
 Books: 
 
-""Essays in Economics: Macroeconomic analyzes and perspectives of economic thought Vol.2 "https://www.google.com/books/edition/Essays_in_Economics/jVkgEgAAQBAJ?hl=en&gbpv=1&pg=PP1&printsec=frontcover"
+"Essays in Economics: Macroeconomic analyzes and perspectives of economic thought Vol.1":https://www.google.com/books/edition/Essays_in_Economics/jVkgEgAAQBAJ?hl=en&gbpv=1&pg=PP1&printsec=frontcover
+
 
 "Essays in Economics: Macroeconomic analyzes and perspectives of economic thought Vol.2":https://books.google.com/books/about?id=xBolEgAAQBAJ
 
