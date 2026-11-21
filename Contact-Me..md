@@ -1,5 +1,4 @@
-```html
-<section class="contact-section" aria-labelledby="contact-heading">
+`<section class="contact-section" aria-labelledby="contact-heading">
   <h1 id="contact-heading">Contact Us</h1>
   <p>Send us a message and we’ll get back to you soon.</p>
 
@@ -89,5 +88,4 @@
     font-weight: 600;
     cursor: pointer;
   }
-</style>
-```
+</style>`
