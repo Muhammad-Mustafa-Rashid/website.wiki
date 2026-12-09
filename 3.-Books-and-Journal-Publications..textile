@@ -1,13 +1,4 @@
 
-
-Books: 
-
-"Essays in Economics: Macroeconomic analyzes and perspectives of economic thought Vol.1":https://www.google.com/books/edition/Essays_in_Economics/jVkgEgAAQBAJ?hl=en&gbpv=1&pg=PP1&printsec=frontcover
-
-
-"Essays in Economics: Macroeconomic analyzes and perspectives of economic thought Vol.2":https://books.google.com/books/about?id=xBolEgAAQBAJ
-
-
 Journal Publications: 
 
  @article{Rashid_2026, title={Real options: Capital investment appraisal; estimating the market price of risk and application to the valuation of a new business.}, url={http://dx.doi.org/10.2139/ssrn.6451898}, DOI={10.2139/ssrn.6451898}, publisher={Elsevier BV}, author={Rashid, Muhammad Mustafa}, year={2026} }
