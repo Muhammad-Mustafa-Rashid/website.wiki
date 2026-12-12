@@ -141,11 +141,8 @@ year={2016}
 title={Berkeley Blues; Ford Community Corps Partnership: Integrating Environmental Ethic, Bioethics and the Ethics of Emerging Technology into a Comprehensive Leadership Philosophy. A Regional Study, Detroit Michigan. (Covid, Edition)},
 author={Muhammad Mustafa Rashid and Rashid, Muhammad Mustafa}
 },
-@book{Muhammad_Mustafa_Rashid_130171923,
-title={Essays in Economics: Macroeconomic analyzes and perspectives of economic thought.},
-journal={KSP Books},
-author={Muhammad Mustafa Rashid}
-},
+
+}
 @misc{Muhammad_Mustafa_Rashid_225305509,
 title={Eurodollar Futures, LIBOR and the SFOR},
 author={Muhammad Mustafa Rashid and Rashid, Muhammad Mustafa}
