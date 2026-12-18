@@ -1,6 +1,18 @@
 
 Journal Publications: 
 
+Economics
+
+Finance: 
+
+Business:
+
+Philosophy:
+
+Foreign Policy
+
+
+
  @article{Rashid_2026, title={Real options: Capital investment appraisal; estimating the market price of risk and application to the valuation of a new business.}, url={http://dx.doi.org/10.2139/ssrn.6451898}, DOI={10.2139/ssrn.6451898}, publisher={Elsevier BV}, author={Rashid, Muhammad Mustafa}, year={2026} }
 ,
 @misc{Muhammad_Mustafa_Rashid_226979751,
