@@ -1,1 +1,1 @@
-Marketing and Design Portfolio
+Marketing Portfolio
